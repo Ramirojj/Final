@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Nwind", "Nwind.csproj", "{BDD3B8B4-7BE3-E0EF-EC0A-C7FABC4E659E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDD3B8B4-7BE3-E0EF-EC0A-C7FABC4E659E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDD3B8B4-7BE3-E0EF-EC0A-C7FABC4E659E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDD3B8B4-7BE3-E0EF-EC0A-C7FABC4E659E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDD3B8B4-7BE3-E0EF-EC0A-C7FABC4E659E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A23916C3-6F00-4589-8829-72DD84647476}
+	EndGlobalSection
+EndGlobal

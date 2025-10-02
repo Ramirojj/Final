@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/dea95cf2-f975-4913-b1ec-ccb53c15d353/resourceGroups/number50/providers/Microsoft.Web/sites/Number50",
+    "appService.deploySubpath": "bin/Publish"
+}
