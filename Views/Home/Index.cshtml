@@ -39,10 +39,11 @@
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-database"></i>
               Products </a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#"><i class="bi bi-menu-down"></i></i></i>Browse Categories</a></li>
+             <a class="dropdown-item" href="/Product/Category">
+<i class="bi bi-menu-down"></i>Browse Categories</a></li>
               <li><a class="dropdown-item" href="#"><i class="bi bi-search"></i>Product Search</a></li>
               <li><hr class="dropdown-divider"></li>
-              <li><a class="dropdown-item" href="#"> <i class="bi bi-tags"></i></i>Current Discounts</a></li><!--icon  bootrap tag bi-tags-->
+              <li><a class="dropdown-item" asp-controller="Product" asp-action="Discounts"><i class="bi bi-tags"></i></i>Current Discounts</a></li><!--icon  bootrap tag bi-tags-->
               <!--<p><i class="bi bi-3-square"></i> Current Discounts</p>-->
             </ul>
           </li>

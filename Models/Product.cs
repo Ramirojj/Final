@@ -1,4 +1,6 @@
+using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations.Schema;
+
 public class Product {
   public int ProductId { get; set; }
   public string ProductName { get; set; }
@@ -11,4 +13,5 @@ public class Product {
   public bool Discontinued { get; set; }
   public int CategoryId { get; set; }
   public Category Category { get; set; }
+  public ICollection<Discount> Discounts { get; set; } = new List<Discount>();
 }

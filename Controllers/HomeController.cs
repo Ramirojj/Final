@@ -13,11 +13,3 @@ public class HomeController(DataContext db) : Controller
     }
 }
 
-
-/*
-
-
-
-
-
-*/
